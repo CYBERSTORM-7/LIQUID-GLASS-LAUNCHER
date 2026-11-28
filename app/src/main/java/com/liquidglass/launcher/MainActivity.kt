@@ -159,7 +159,7 @@ private fun LiquidLauncher() {
 
         HomeScreen(
             apps = apps,
-            onOpenApp = { launchApp(context, it.packageName) },
+            onOpenApp = { launchApp(context, it) },
             onOpenDrawer = { drawerOpen = true },
             onSearch = { searchOpen = true },
             onSettings = { settingsOpen = true },
@@ -184,7 +184,7 @@ private fun LiquidLauncher() {
                 query = query,
                 onQueryChange = { query = it },
                 onClose = { drawerOpen = false },
-                onOpenApp = { launchApp(context, it.packageName) },
+                onOpenApp = { launchApp(context, it) },
                 glassAlpha = glassStrength,
                 blurAmount = glassBlur
             )
@@ -196,7 +196,7 @@ private fun LiquidLauncher() {
                 query = query,
                 onQueryChange = { query = it },
                 onClose = { searchOpen = false; query = "" },
-                onOpenApp = { launchApp(context, it.packageName) }
+                onOpenApp = { launchApp(context, it) }
             )
         }
 
